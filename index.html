@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carta Romántica ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bgCanvas"></canvas>
+  <main class="scene">
+    <button class="envelope" id="envelope" aria-expanded="false" aria-label="Abrir carta">
+      <div class="back"></div>
+      <div class="side left"></div>
+      <div class="side right"></div>
+      <div class="bottom-flap"></div>
+      <div class="top-flap"></div>
+
+      <div class="seal" id="seal"><span>💖</span></div>
+
+      <article class="letter" id="letter">
+        <header>
+          <h1>Para ti 💌</h1>
+          <p class="subtitle">Toca el sello para abrir</p>
+        </header>
+        <section class="content">
+          <p>
+            Sé que nunca te escribí cartas y te dije que no necesito que me lo pidas, pero hay cosas que solo pueden decirse con palabras que se sienten,
+            no con mensajes rápidos o llamadas que se cortan. Hoy quiero dejarte esto, no para que lo leas una vez,
+            sino para que lo guardes en ese rincón donde viven las cosas que realmente importan.
+          </p>
+          <p>
+            A veces pienso en cómo cambiaste mi forma de ver los días: ahora todo tiene un color distinto,
+            uno que no sabía que existía hasta que llegaste tú. 
+            No fue una casualidad, fue el tipo de destino que sonríe cuando dos miradas se cruzan sin querer.
+          </p>
+          <p>
+            Me gusta cómo haces que lo simple se sienta especial, cómo tu voz se queda dando vueltas en mi mente,
+            incluso cuando el silencio parece llenar todo. Y aunque a veces las palabras se me escapan,
+            quiero que sepas que en cada pensamiento hay un “te quiero” escondido.
+          </p>
+          <p class="closing">
+            Si algún día dudas de lo que siento, vuelve a leer esta carta.  
+            Porque aquí, en cada línea, hay un pedacito de mí… que siempre será tuyo.
+          </p>
+          <p class="sign">Con todo mi amor,<br>Jesús ❤️</p>
+        </section>
+      </article>
+
+      <div class="sparkles"><span></span><span></span><span></span><span></span><span></span></div>
+    </button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
